@@ -32,10 +32,6 @@
         "api": "https://api.apibdzy.com/api.php/provide/vod/"
     },
     {
-        "name": "ck资源",
-        "api": "https://ckzy.me/api.php/provide/vod"
-    },
-    {
         "name": "U酷资源",
         "api": "https://api.ukuapi.com/api.php/provide/vod"
     },
@@ -68,10 +64,6 @@
         "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/"
     },
     {
-        "name": "森林资源",
-        "api": "https://slapibf.com/api.php/provide/vod/"
-    },
-    {
         "name": "閃電資源",
         "api": "https://sdzyapi.com/api.php/provide/vod/from/sdm3u8/"
     },
@@ -84,20 +76,8 @@
         "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/"
     },
     {
-        "name": "奥斯卡资源网",
-        "api": "https://aosikazy.com/api.php/provide/vod"
-    },
-    {
         "name": "闪电资源",
         "api": "http://sdzyapi.com/api.php/provide/vod/"
-    },
-    {
-        "name": "艾旦影视",
-        "api": "https://lovedan.net/api.php/provide/vod/"
-    },
-    {
-        "name": "大地",
-        "api": "https://dadiapi.com/api.php/provide/vod/at/json/"
     },
     {
         "name": "新浪资源",
@@ -108,48 +88,8 @@
         "api": "http://cj.ffzyapi.com/api.php/provide/vod/"
     },
     {
-        "name": "91md",
-        "api": "https://91md.me/api.php/provide/vod/from/mdm3u8"
-    },
-    {
         "name": "速博资源",
         "api": "https://subocaiji.com/api.php/provide/vod/"
-    },
-    {
-        "name": "乐播资源",
-        "api": "https://lbapi9.com/api.php/provide/vod/at/json/"
-    },
-    {
-        "name": "91麻豆",
-        "api": "https://91md.me/api.php/provide/vod/"
-    },
-    {
-        "name": "美少女资源",
-        "api": "https://www.msnii.com/api/json.php"
-    },
-    {
-        "name": "淫水机资源",
-        "api": "https://www.xrbsp.com/api/json.php"
-    },
-    {
-        "name": "香奶儿资源",
-        "api": "https://www.gdlsp.com/api/json.php"
-    },
-    {
-        "name": "白嫖资源",
-        "api": "https://www.kxgav.com/api/json.php"
-    },
-    {
-        "name": "黄AV资源",
-        "api": "https://www.pgxdy.com/api/json.php"
-    },
-    {
-        "name": "番号资源",
-        "api": "http://fhapi9.com/api.php/provide/vod/"
-    },
-    {
-        "name": "鲨鱼资源",
-        "api": "https://shayuapi.com/api.php/provide/vod"
     },
     {
         "name": "步步高资源",
@@ -352,22 +292,6 @@
         "api": "https://jyzyapi.com/api.php/provide/vod"
     },
     {
-        "name": "🔞155资源",
-        "api": "https://155api.com/api.php/provide/vod"
-    },
-    {
-        "name": "🔞鸡坤资源",
-        "api": "https://jkunzyapi.com/api.php/provide/vod"
-    },
-    {
-        "name": "🔞滴滴资源",
-        "api": "https://api.ddapi.cc/api.php/provide/vod/"
-    },
-    {
-        "name": "🔞精品资源",
-        "api": "https://www.jingpinx.com/api.php/provide/vod"
-    },
-    {
         "name": "U酷影视",
         "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8"
     },
@@ -392,22 +316,6 @@
         "api": "https://www.gnpt.net/api.php/provide/vod"
     },
     {
-        "name": "🚀精东",
-        "api": "http://chujia.cc/api.php/provide/vod/from/m3u8"
-    },
-    {
-        "name": "🚀奶香",
-        "api": "https://naixxzy.com/api.php/provide/vod/"
-    },
-    {
-        "name": "🚀玉兔",
-        "api": "https://apiyutu.com/api.php/provide/vod"
-    },
-    {
-        "name": "成人19",
-        "api": "http://91md.me/api.php/provide/vod"
-    },
-    {
         "name": "索尼┃资源",
         "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8"
     },
@@ -420,40 +328,8 @@
         "api": "http://cj.ffzyapi.com/api.php/provide/vod/from/ffm3u8"
     },
     {
-        "name": "桃花资源",
-        "api": "https://thzy1.me/api.php/provide/vod"
-    },
-    {
-        "name": "玉兔资源",
-        "api": "https://yutuzy3.com/api.php/provide/vod"
-    },
-    {
-        "name": "老色逼资源站",
-        "api": "https://apilsbzy1.com/api.php/provide/vod"
-    },
-    {
-        "name": "森林资源",
-        "api": "https://senlinzy2.com/api.php/provide/vod"
-    },
-    {
-        "name": "【9kg】大奶子资源",
-        "api": "https://apidanaizi.com/api.php/provide/vod"
-    },
-    {
         "name": "暴风(采集)",
         "api": "http://app.bfzyapi.com/api.php/provide/vod"
-    },
-    {
-        "name": "成人27",
-        "api": "http://madouse.la/api.php/provide/vod"
-    },
-    {
-        "name": "🔞虎牙采集",
-        "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8"
-    },
-    {
-        "name": "🔞采集.森林资源",
-        "api": "https://beiyong.slapibf.com/api.php/provide/vod"
     },
     {
         "name": "光速资源",
@@ -468,52 +344,12 @@
         "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8"
     },
     {
-        "name": "www.155api.com",
-        "api": "https://www.155api.com/api.php/provide/vod"
-    },
-    {
         "name": "魔都资源",
         "api": "https://www.moduzy.com/api.php/provide/vod/"
     },
     {
-        "name": "奶香香资源",
-        "api": "https://naixxzy1.com/api.php/provide/vod/"
-    },
-    {
-        "name": "奥斯卡资源",
-        "api": "https://aosikazy2.com/api.php/provide/vod/"
-    },
-    {
-        "name": "成人11",
-        "api": "http://apilj.com/api.php/provide/vod"
-    },
-    {
-        "name": "性吧资源",
-        "api": "https://json.xingba222.com/api.php/provide/vod"
-    },
-    {
-        "name": "悦妠资源",
-        "api": "https://vnzyz.com/api.php/provide/vod"
-    },
-    {
-        "name": "*辣椒资源",
-        "api": "http://api.11bat.com/api.php/provide/vod"
-    },
-    {
-        "name": "*辣椒资源",
-        "api": "http://www.lajiaozy18.com/api.php/provide/vod"
-    },
-    {
         "name": "🍃爱奇艺┃采集",
         "api": "https://www.iqiyizyapi.com/api.php/provide/vod"
-    },
-    {
-        "name": "辣椒采集",
-        "api": "https://apilj.com/api.php/provide/vod"
-    },
-    {
-        "name": "森林资源",
-        "api": "http://slapibf.com/api.php/provide/vod"
     },
     {
         "name": "🎬360 资源",
@@ -532,48 +368,12 @@
         "api": "https://xsd.sdzyapi.com/api.php/provide/vod"
     },
     {
-        "name": "🔞黄色仓库",
-        "api": "https://hsckzy.xyz/api.php/provide/vod"
-    },
-    {
-        "name": "🔞豆豆资源",
-        "api": "https://api.douapi.cc/api.php/provide/vod"
-    },
-    {
-        "name": "🔞黑料资源",
-        "api": "https://www.heiliaozyapi.com/api.php/provide/vod"
-    },
-    {
-        "name": "🔞杏吧资源",
-        "api": "https://xingba222.com/api.php/provide/vod"
-    },
-    {
         "name": "如意资源",
         "api": "http://cj.rycjapi.com/api.php/provide/vod"
     },
     {
         "name": "速播",
         "api": "https://www.subocaiji.com/api.php/provide/vod"
-    },
-    {
-        "name": "杏吧资源",
-        "api": "https://xingba111.com/api.php/provide/vod"
-    },
-    {
-        "name": "🔞JP98资源⭐",
-        "api": "https://jp98.vip/api.php/provide/vod"
-    },
-    {
-        "name": "🔞CK成人⭐",
-        "api": "https://www.ckzy1.com/api.php/provide/vod"
-    },
-    {
-        "name": "🔞玉兔资源⭐",
-        "api": "https://yutuzy10.com/api.php/provide/vod"
-    },
-    {
-        "name": "🔞黄色仓库⭐",
-        "api": "https://hsckzy.vip/api.php/provide/vod"
     },
     {
         "name": "🔵暴风APP⭐",
@@ -592,24 +392,12 @@
         "api": "https://api.okzyw.net/api.php/provide/vod"
     },
     {
-        "name": "AV-黄仓888",
-        "api": "https://hsckzy888.com/api.php/provide/vod"
-    },
-    {
-        "name": "新极品资源站",
-        "api": "https://jipinvip1.com/api.php/provide/vod"
-    },
-    {
         "name": "豪华资源站",
         "api": "https://haohuazy.com/api.php/provide/vod"
     },
     {
         "name": "红牛资源站",
         "api": "http://hongniuzy2.com/api.php/provide/vod"
-    },
-    {
-        "name": "黑料资源站",
-        "api": "https://heiliaozyapi.com/api.php/provide/vod"
     },
     {
         "name": "索尼采集站",
@@ -624,20 +412,8 @@
         "api": "https://mtzy5.com/api.php/provide/vod"
     },
     {
-        "name": "越南资源站",
-        "api": "https://api.vnzyz.com/api.php/provide/vod"
-    },
-    {
-        "name": "番茄资源站",
-        "api": "https://fqzy.me/api.php/provide/vod"
-    },
-    {
         "name": "最大",
         "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8"
-    },
-    {
-        "name": "麻豆视频|AV|G",
-        "api": "http://www.madouse.la/api.php/provide/vod"
     },
     {
         "name": "短剧一",
@@ -656,16 +432,8 @@
         "api": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
     },
     {
-        "name": "艾旦影视",
-        "api": "http://lovedan.net/api.php/provide/vod"
-    },
-    {
         "name": "魔都资源",
         "api": "https://mdzyapi.com/api.php/provide/vod"
-    },
-    {
-        "name": "百花资源站",
-        "api": "https://bhziyuan.com/api.php/provide/vod"
     },
     {
         "name": "非凡资源",
@@ -710,5 +478,237 @@
     {
         "name": "在线之家",
         "api": "cms://zxzj"
+    },
+    {
+        "name": "ck资源",
+        "api": "https://ckzy.me/api.php/provide/vod"
+    },
+    {
+        "name": "森林资源",
+        "api": "https://slapibf.com/api.php/provide/vod/"
+    },
+    {
+        "name": "奥斯卡资源网",
+        "api": "https://aosikazy.com/api.php/provide/vod"
+    },
+    {
+        "name": "艾旦影视",
+        "api": "https://lovedan.net/api.php/provide/vod/"
+    },
+    {
+        "name": "大地",
+        "api": "https://dadiapi.com/api.php/provide/vod/at/json/"
+    },
+    {
+        "name": "91md",
+        "api": "https://91md.me/api.php/provide/vod/from/mdm3u8"
+    },
+    {
+        "name": "乐播资源",
+        "api": "https://lbapi9.com/api.php/provide/vod/at/json/"
+    },
+    {
+        "name": "91麻豆",
+        "api": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+        "name": "美少女资源",
+        "api": "https://www.msnii.com/api/json.php"
+    },
+    {
+        "name": "淫水机资源",
+        "api": "https://www.xrbsp.com/api/json.php"
+    },
+    {
+        "name": "香奶儿资源",
+        "api": "https://www.gdlsp.com/api/json.php"
+    },
+    {
+        "name": "白嫖资源",
+        "api": "https://www.kxgav.com/api/json.php"
+    },
+    {
+        "name": "黄AV资源",
+        "api": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+        "name": "番号资源",
+        "api": "http://fhapi9.com/api.php/provide/vod/"
+    },
+    {
+        "name": "鲨鱼资源",
+        "api": "https://shayuapi.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞155资源",
+        "api": "https://155api.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞鸡坤资源",
+        "api": "https://jkunzyapi.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞滴滴资源",
+        "api": "https://api.ddapi.cc/api.php/provide/vod/"
+    },
+    {
+        "name": "🔞精品资源",
+        "api": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
+        "name": "🚀精东",
+        "api": "http://chujia.cc/api.php/provide/vod/from/m3u8"
+    },
+    {
+        "name": "🚀奶香",
+        "api": "https://naixxzy.com/api.php/provide/vod/"
+    },
+    {
+        "name": "🚀玉兔",
+        "api": "https://apiyutu.com/api.php/provide/vod"
+    },
+    {
+        "name": "成人19",
+        "api": "http://91md.me/api.php/provide/vod"
+    },
+    {
+        "name": "桃花资源",
+        "api": "https://thzy1.me/api.php/provide/vod"
+    },
+    {
+        "name": "玉兔资源",
+        "api": "https://yutuzy3.com/api.php/provide/vod"
+    },
+    {
+        "name": "老色逼资源站",
+        "api": "https://apilsbzy1.com/api.php/provide/vod"
+    },
+    {
+        "name": "森林资源",
+        "api": "https://senlinzy2.com/api.php/provide/vod"
+    },
+    {
+        "name": "【9kg】大奶子资源",
+        "api": "https://apidanaizi.com/api.php/provide/vod"
+    },
+    {
+        "name": "成人27",
+        "api": "http://madouse.la/api.php/provide/vod"
+    },
+    {
+        "name": "🔞虎牙采集",
+        "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8"
+    },
+    {
+        "name": "🔞采集.森林资源",
+        "api": "https://beiyong.slapibf.com/api.php/provide/vod"
+    },
+    {
+        "name": "www.155api.com",
+        "api": "https://www.155api.com/api.php/provide/vod"
+    },
+    {
+        "name": "奶香香资源",
+        "api": "https://naixxzy1.com/api.php/provide/vod/"
+    },
+    {
+        "name": "奥斯卡资源",
+        "api": "https://aosikazy2.com/api.php/provide/vod/"
+    },
+    {
+        "name": "成人11",
+        "api": "http://apilj.com/api.php/provide/vod"
+    },
+    {
+        "name": "性吧资源",
+        "api": "https://json.xingba222.com/api.php/provide/vod"
+    },
+    {
+        "name": "悦妠资源",
+        "api": "https://vnzyz.com/api.php/provide/vod"
+    },
+    {
+        "name": "*辣椒资源",
+        "api": "http://api.11bat.com/api.php/provide/vod"
+    },
+    {
+        "name": "*辣椒资源",
+        "api": "http://www.lajiaozy18.com/api.php/provide/vod"
+    },
+    {
+        "name": "辣椒采集",
+        "api": "https://apilj.com/api.php/provide/vod"
+    },
+    {
+        "name": "森林资源",
+        "api": "http://slapibf.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞黄色仓库",
+        "api": "https://hsckzy.xyz/api.php/provide/vod"
+    },
+    {
+        "name": "🔞豆豆资源",
+        "api": "https://api.douapi.cc/api.php/provide/vod"
+    },
+    {
+        "name": "🔞黑料资源",
+        "api": "https://www.heiliaozyapi.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞杏吧资源",
+        "api": "https://xingba222.com/api.php/provide/vod"
+    },
+    {
+        "name": "杏吧资源",
+        "api": "https://xingba111.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞JP98资源⭐",
+        "api": "https://jp98.vip/api.php/provide/vod"
+    },
+    {
+        "name": "🔞CK成人⭐",
+        "api": "https://www.ckzy1.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞玉兔资源⭐",
+        "api": "https://yutuzy10.com/api.php/provide/vod"
+    },
+    {
+        "name": "🔞黄色仓库⭐",
+        "api": "https://hsckzy.vip/api.php/provide/vod"
+    },
+    {
+        "name": "AV-黄仓888",
+        "api": "https://hsckzy888.com/api.php/provide/vod"
+    },
+    {
+        "name": "新极品资源站",
+        "api": "https://jipinvip1.com/api.php/provide/vod"
+    },
+    {
+        "name": "黑料资源站",
+        "api": "https://heiliaozyapi.com/api.php/provide/vod"
+    },
+    {
+        "name": "越南资源站",
+        "api": "https://api.vnzyz.com/api.php/provide/vod"
+    },
+    {
+        "name": "番茄资源站",
+        "api": "https://fqzy.me/api.php/provide/vod"
+    },
+    {
+        "name": "麻豆视频|AV|G",
+        "api": "http://www.madouse.la/api.php/provide/vod"
+    },
+    {
+        "name": "艾旦影视",
+        "api": "http://lovedan.net/api.php/provide/vod"
+    },
+    {
+        "name": "百花资源站",
+        "api": "https://bhziyuan.com/api.php/provide/vod"
     }
 ]
